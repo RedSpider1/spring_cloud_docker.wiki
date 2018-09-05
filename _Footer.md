@@ -1,1 +1,1 @@
-Developed By RedSpider
+Powered By RedSpider
